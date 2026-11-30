@@ -6,17 +6,24 @@
 
 **Systems and Networks Technician · Cybersecurity · Aspiring SOC analyst**
 
-Student in Licence Cyber Security and Digital Trust (L-CSCN, S5) · 850+ PCs managed at CMC · El Jadida, Morocco
+Student in Licence Cyber Security and Digital Trust (L-CSCN, S5) · 850+ PCs managed at CMC · Studying in El Jadida, internship in Casablanca-Settat
 
 <a href="mailto:Bouchariliass@gmail.com"><img src="https://img.shields.io/badge/OPEN%20TO-INTERNSHIPS-fbefd5?style=for-the-badge&labelColor=7d0000" alt="Open to internships"></a>
-<img src="https://img.shields.io/badge/LOCATION-EL%20JADIDA%2C%20CASABLANCA--SETTAT%2C%20MOROCCO-fbefd5?style=for-the-badge&labelColor=7d0000" alt="El Jadida, Casablanca-Settat, Morocco">
-<a href="https://iliassbouchari.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-ILIASSBOUCHARI.GITHUB.IO-ffd98a?style=for-the-badge&labelColor=7d0000" alt="Portfolio"></a>
+<img src="https://img.shields.io/badge/LOCATION-STUDYING%20IN%20EL%20JADIDA%2C%20INTERNSHIP%20IN%20CASABLANCA--SETTAT-fbefd5?style=for-the-badge&labelColor=7d0000" alt="Studying in El Jadida, internship in Casablanca-Settat, Morocco">
+<a href="https://iliassbouchari.github.io/cv-v2/"><img src="https://img.shields.io/badge/PORTFOLIO-CV--V2-ffd98a?style=for-the-badge&labelColor=7d0000" alt="Portfolio"></a>
+<a href="https://iliassbouchari.github.io/"><img src="https://img.shields.io/badge/ONLINE%20CV-ILIASSBOUCHARI.GITHUB.IO-fbefd5?style=for-the-badge&labelColor=7d0000" alt="Online CV"></a>
 <a href="https://www.linkedin.com/in/iliassbouchari/"><img src="https://img.shields.io/badge/LINKEDIN-ILIASSBOUCHARI-fbefd5?style=for-the-badge&labelColor=7d0000" alt="LinkedIn"></a>
-<a href="https://www.credly.com/users/iliass-bouchari/badges/credly"><img src="https://img.shields.io/badge/CREDLY-CCNA%20BADGES-ffd98a?style=for-the-badge&labelColor=7d0000" alt="Credly CCNA badges"></a>
+<a href="https://www.credly.com/users/iliass-bouchari/badges/credly"><img src="https://img.shields.io/badge/CREDLY-3%20CISCO%20CCNA%20BADGES-ffd98a?style=for-the-badge&labelColor=7d0000" alt="Credly: 3 Cisco CCNA course badges"></a>
 
 </div>
 
 ---
+
+## Featured projects
+
+1. **[CMC Infrastructure Toolkit](https://github.com/iliassbouchari/cmc-infrastructure-toolkit)**: PowerShell automation cut workstation setup from about 20 minutes to under 3 minutes per PC. Sanitized scripts and docs from our CMC internship report (Active Directory, GPO deployment, workstation hardening), built with Mohamed Zegui.
+2. **[CSCN S5 Timetable](https://iliassbouchari.github.io/cscn/)**: a French and English timetable page with a Today highlight, PNG export and links to the course materials. [Repo](https://github.com/iliassbouchari/cscn)
+3. **[Portfolio](https://iliassbouchari.github.io/cv-v2/)**: my projects, experience and write-ups, in French and English with light and dark themes. [Repo](https://github.com/iliassbouchari/cv-v2) · [Online CV](https://iliassbouchari.github.io/)
 
 ## About me
 
@@ -27,11 +34,11 @@ Student in Licence Cyber Security and Digital Trust (L-CSCN, S5) · 850+ PCs man
 <details>
 <summary>Plain-text version</summary>
 
-Student in Licence Cyber Security and Digital Trust (L-CSCN, S5), Sep 2026 – Jun 2027, at the Faculté Polydisciplinaire de Sidi Bennour (FPSB), Université Chouaib Doukkali. I build on the OFPPT Technicien Spécialisé Infrastructure Digitale (Systèmes et Réseaux, 2024 – 2026) and Cisco CCNA 1-3. I like building and securing real infrastructure: Active Directory, Cisco networks, Fortinet firewalls and automation that saves time on the ground. Based in El Jadida, Casablanca-Settat, Morocco.
+Student in Licence Cyber Security and Digital Trust (L-CSCN, S5), Sep 2026 – Jun 2027, at the Faculté Polydisciplinaire de Sidi Bennour (FPSB), Université Chouaib Doukkali. I build on the OFPPT Technicien Spécialisé Infrastructure Digitale (Systèmes et Réseaux, 2024 – 2026) and Cisco CCNA 1-3. I like building and securing real infrastructure: Active Directory, Cisco networks, Fortinet firewalls and automation that saves time on the ground. Living in El Jadida for my studies; internship in Casablanca-Settat, Morocco.
 
 -  Managed **850+ PCs** on the CMC campus domain (Jan–Jun 2026)
 -  Worked with **Fortinet, Cisco and Windows Server** during the CMC internship
--  Three **Cisco CCNA** levels, with verified Credly badges
+-  **3 Cisco CCNA course badges** on Credly: [Introduction to Networks](https://www.credly.com/badges/4e587400-68ad-4b11-a059-6a8212e51422/public_url) · [Switching, Routing, and Wireless Essentials](https://www.credly.com/badges/726f8ac8-f2c6-4a55-8b76-9e81c3143165/public_url) · [Enterprise Networking, Security, and Automation](https://www.credly.com/badges/1f35f72e-a121-410f-9262-389c03c4da4b/public_url)
 -  Goal: **SOC analyst**, using **Wazuh** (SIEM)
 -  English – B2 · French – A2
 -  Reach me: [Bouchariliass@gmail.com](mailto:Bouchariliass@gmail.com)
