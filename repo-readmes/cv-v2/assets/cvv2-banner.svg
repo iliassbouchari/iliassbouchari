@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 260" width="1280" height="260">
+<defs>
+<radialGradient id="bg" cx="78%" cy="55%" r="85%"><stop offset="0" stop-color="#c70b0b"/><stop offset=".6" stop-color="#a90606"/><stop offset="1" stop-color="#7d0000"/></radialGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fbefd5" stroke-opacity=".07"/></pattern>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<style>
+text{font-family:Consolas,'Cascadia Mono','Lucida Console','DejaVu Sans Mono',monospace}
+.title{font-size:48px;font-weight:700;letter-spacing:3px;fill:#fbefd5;animation:tin 14s ease-out infinite}
+.sub{font-size:17px;letter-spacing:2px;fill:#ffd98a;animation:sin 14s ease-out infinite}
+@keyframes tin{0%,4%{opacity:0;transform:translateX(-24px)}12%,93%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes sin{0%,10%{opacity:0;transform:translateX(-24px)}18%,93%{opacity:1;transform:none}100%{opacity:0}}
+.bob{animation:bob 3s ease-in-out infinite alternate}
+@keyframes bob{0%{transform:translateY(-8px)}100%{transform:translateY(8px)}}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 10s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.marq{animation:mq 12s linear infinite}
+@keyframes mq{0%{transform:translateX(0)}100%{transform:translateX(-640px)}}
+.cur{animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+</style>
+<rect width="1280" height="260" fill="url(#bg)"/>
+<rect width="1280" height="260" fill="url(#grid)"/>
+<rect x="2" y="2" width="1276" height="256" rx="14" fill="none" stroke="#fbefd5" stroke-opacity=".25" stroke-width="2"/>
+<text class="title" x="60" y="104">PORTFOLIO — ILIASS BOUCHARI</text>
+<text class="sub" x="60" y="142">GRAPHIC DESIGN · SYSTEMS &amp; NETWORKS · CYBERSECURITY</text>
+<text x="60" y="176" font-size="15" fill="#fbefd5" opacity=".85">FR / EN · Light &amp; dark · Skills map · Terminal easter eggs</text>
+<g transform="translate(1080,110)">
+<g class="bob"><circle r="52" fill="none" stroke="#ffd98a" stroke-width="4" stroke-dasharray="10 8" class="spin"/><circle r="30" fill="#fbefd5"/><circle r="12" fill="#7d0000"/></g>
+</g>
+<g transform="translate(1080,200)">
+<rect x="-46" y="-16" width="92" height="32" rx="6" fill="#0c0808" opacity=".6" stroke="#ffd98a"/>
+<text text-anchor="middle" y="5" font-size="13" fill="#ffd98a">2026</text>
+</g>
+<clipPath id="mc"><rect x="60" y="196" width="700" height="28"/></clipPath>
+<g clip-path="url(#mc)"><g class="marq"><text x="0" y="216" font-size="14" letter-spacing="3" fill="#fbefd5" opacity=".8">LOGO · BRANDING · POSTERS · SOCIAL · UI · LOGO · BRANDING · POSTERS · SOCIAL · UI · </text></g></g>
+<text class="cur" x="60" y="242" font-size="16" fill="#ffd98a">▊</text>
+</svg>

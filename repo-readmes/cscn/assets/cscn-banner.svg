@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 260" width="1280" height="260">
+<defs>
+<radialGradient id="bg" cx="78%" cy="55%" r="85%"><stop offset="0" stop-color="#c70b0b"/><stop offset=".6" stop-color="#a90606"/><stop offset="1" stop-color="#7d0000"/></radialGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fbefd5" stroke-opacity=".07"/></pattern>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<style>
+text{font-family:Consolas,'Cascadia Mono','Lucida Console','DejaVu Sans Mono',monospace}
+.title{font-size:52px;font-weight:700;letter-spacing:3px;fill:#fbefd5;animation:tin 14s ease-out infinite}
+.sub{font-size:18px;letter-spacing:2px;fill:#ffd98a;animation:sin 14s ease-out infinite}
+@keyframes tin{0%,4%{opacity:0;transform:translateX(-24px)}12%,93%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes sin{0%,10%{opacity:0;transform:translateX(-24px)}18%,93%{opacity:1;transform:none}100%{opacity:0}}
+.hand{transform-box:fill-box;transform-origin:50% 100%}
+.h1{animation:spin 12s linear infinite}
+.h2{animation:spin 2s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.flip{transform-box:fill-box;transform-origin:50% 0%;animation:flip 4s ease-in-out infinite}
+@keyframes flip{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.15)}}
+.pulse{animation:pl 1.8s ease-in-out infinite alternate}
+@keyframes pl{0%{opacity:.4}100%{opacity:1}}
+.cur{animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.tick{animation:tk 1s steps(1) infinite}
+@keyframes tk{50%{opacity:.3}}
+</style>
+<rect width="1280" height="260" fill="url(#bg)"/>
+<rect width="1280" height="260" fill="url(#grid)"/>
+<rect x="2" y="2" width="1276" height="256" rx="14" fill="none" stroke="#fbefd5" stroke-opacity=".25" stroke-width="2"/>
+<text class="title" x="60" y="108">CSCN S5 · HORAIRE</text>
+<text class="sub" x="60" y="146">UNOFFICIAL STUDENT TIMETABLE — FPSB</text>
+<text x="60" y="182" font-size="15" fill="#fbefd5" opacity=".85">FR / EN · Today highlight · PNG export · ICS · Course-material links</text>
+<text x="60" y="212" font-size="13" fill="#fbefd5" opacity=".6">Mon–Fri · 7 modules · 13 sessions · Sidi Bennour</text>
+<g transform="translate(1020,130)">
+<circle r="78" fill="#0c0808" opacity=".55"/>
+<circle r="78" fill="none" stroke="#ffd98a" stroke-width="3"/>
+<circle r="66" fill="none" stroke="#fbefd5" stroke-opacity=".3"/>
+<g class="hand h1"><line x1="0" y1="0" x2="0" y2="-52" stroke="#fbefd5" stroke-width="6" stroke-linecap="round"/></g>
+<g class="hand h2"><line x1="0" y1="0" x2="0" y2="-64" stroke="#ffd98a" stroke-width="3" stroke-linecap="round"/></g>
+<circle r="7" fill="#ffd98a"/>
+<text y="-92" text-anchor="middle" font-size="13" fill="#ffd98a" letter-spacing="3">TODAY</text>
+</g>
+<g transform="translate(840,130)">
+<rect x="-52" y="-62" width="104" height="124" rx="10" fill="#0c0808" opacity=".55" stroke="#fbefd5" stroke-opacity=".5"/>
+<rect x="-52" y="-62" width="104" height="26" rx="10" fill="#ffd98a"/>
+<g class="flip"><rect x="-44" y="-28" width="88" height="16" rx="3" fill="#fbefd5" opacity=".9"/><rect x="-44" y="-6" width="88" height="16" rx="3" fill="#fbefd5" opacity=".55"/><rect x="-44" y="16" width="56" height="16" rx="3" fill="#b30d0d"/></g>
+<text y="52" text-anchor="middle" font-size="12" fill="#ffd98a">S5</text>
+</g>
+<text class="cur" x="60" y="238" font-size="16" fill="#ffd98a">▊</text>
+</svg>
