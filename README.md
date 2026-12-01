@@ -1,9 +1,6 @@
-<picture>
-  <source media="(max-width: 640px) and (prefers-reduced-motion: no-preference)" srcset=".github/readme-art/mobile.gif">
-  <source media="(max-width: 640px)" srcset=".github/readme-art/mobile.png">
-  <source media="(prefers-reduced-motion: no-preference)" srcset=".github/readme-art/desktop.gif">
-  <img src=".github/readme-art/desktop.png" width="100%" alt="WABI profile. Iliass Bouchari, systems and networks. His cream-flame emblem on crimson.">
-</picture>
+<div align="center">
+
+<img src="wabi-banner.svg" width="100%" alt="WABI - Systems and Networks Technician, Cybersecurity, Aspiring SOC analyst">
 
 # Iliass Bouchari
 
@@ -11,17 +8,18 @@
 
 Student in Licence Cyber Security and Digital Trust (L-CSCN, S5) · 850+ PCs managed at CMC · Studying in El Jadida, internship in Casablanca-Settat
 
-[Read my CV](https://iliassbouchari.github.io/) · [Explore my portfolio](https://iliassbouchari.github.io/cv-v2/) · [Contact me about an internship](mailto:Bouchariliass@gmail.com)
+<a href="mailto:Bouchariliass@gmail.com"><img src="https://img.shields.io/badge/OPEN%20TO-INTERNSHIPS-fbefd5?style=for-the-badge&labelColor=7d0000" alt="Open to internships"></a>
+<img src="https://img.shields.io/badge/LOCATION-STUDYING%20IN%20EL%20JADIDA%2C%20INTERNSHIP%20IN%20CASABLANCA--SETTAT-fbefd5?style=for-the-badge&labelColor=7d0000" alt="Studying in El Jadida, internship in Casablanca-Settat, Morocco">
+<a href="https://iliassbouchari.github.io/cv-v2/"><img src="https://img.shields.io/badge/PORTFOLIO-CV--V2-ffd98a?style=for-the-badge&labelColor=7d0000" alt="Portfolio"></a>
+<a href="https://iliassbouchari.github.io/"><img src="https://img.shields.io/badge/ONLINE%20CV-ILIASSBOUCHARI.GITHUB.IO-fbefd5?style=for-the-badge&labelColor=7d0000" alt="Online CV"></a>
+<a href="https://www.linkedin.com/in/iliassbouchari/"><img src="https://img.shields.io/badge/LINKEDIN-ILIASSBOUCHARI-fbefd5?style=for-the-badge&labelColor=7d0000" alt="LinkedIn"></a>
+<a href="https://www.credly.com/users/iliass-bouchari/badges/credly"><img src="https://img.shields.io/badge/CREDLY-3%20CISCO%20CCNA%20BADGES-ffd98a?style=for-the-badge&labelColor=7d0000" alt="Credly: 3 Cisco CCNA course badges"></a>
 
-[LinkedIn](https://www.linkedin.com/in/iliassbouchari/) · [Cisco course badges on Credly](https://www.credly.com/users/iliass-bouchari/badges/credly)
+</div>
 
-## Featured case studies
+---
 
-1. **[Domain join automation](https://github.com/iliassbouchari/cmc-infrastructure-toolkit/blob/main/scripts/Join-Domain.ps1)** — a USB-run PowerShell script that sets DNS to the domain controller, asks for the naming fields, renames the PC and joins it in the right OU. **About 20 minutes down to under 3 minutes per PC** across 850+ workstations. Built with Mohamed Zegui.
-2. **[Campus Active Directory and GPO deployment](https://github.com/iliassbouchari/cmc-infrastructure-toolkit/blob/main/docs/ad-architecture.md)** — one domain, a 3-level OU tree by administration / pole / room, a naming convention per workstation, and silent software installs by GPO.
-3. **[CSCN S5 timetable](https://iliassbouchari.github.io/cscn/)** — the faculty published the timetable as a picture in a post; I turned it into a bilingual page with a today highlight, PNG and `.ics` export, that also works offline as a PWA.
-
-## Current focus
+## Right now
 
 | Focus | Detail |
 |---|---|
@@ -30,19 +28,32 @@ Student in Licence Cyber Security and Digital Trust (L-CSCN, S5) · 850+ PCs man
 | **Working towards** | SOC analyst, with Wazuh (SIEM) as the track I am building on |
 | **Available for** | A systems, networks or cybersecurity internship in Casablanca-Settat |
 
-## Repository directory
+## My repositories
 
-Start with the toolkit for the implementation or the online CV for a two-minute overview.
+Five repositories, one design: same banner family, same badge colours (`#7d0000` / `#fbefd5` / `#ffd98a`), same monospace type. Start with the toolkit if you want the technical depth; start with the online CV if you have two minutes.
 
-| Repository | What it contains | Open |
-|---|---|---|
-| [iliassbouchari](https://github.com/iliassbouchari/iliassbouchari) | This profile: the entry point and the index of everything below<br><em>SVG · Markdown</em> | you are here |
-| [cmc-infrastructure-toolkit](https://github.com/iliassbouchari/cmc-infrastructure-toolkit) | 8 PowerShell scripts, 5 docs and the full internship report from the 850+ PC campus (AD DS, GPO, hardening)<br><em>PowerShell · Windows Server · GPO</em> | [report](https://github.com/iliassbouchari/cmc-infrastructure-toolkit/blob/main/Rapport_Stage_CMC.pdf) |
-| [cscn](https://github.com/iliassbouchari/cscn) | CSCN S5 timetable: French and English, offline PWA, PNG and `.ics` export<br><em>HTML · CSS · JS</em> | [open](https://iliassbouchari.github.io/cscn/) |
-| [cv-v2](https://github.com/iliassbouchari/cv-v2) | Portfolio: the three case studies, experience, write-ups as PDF<br><em>HTML · CSS · JS</em> | [open](https://iliassbouchari.github.io/cv-v2/) |
-| [iliassbouchari.github.io](https://github.com/iliassbouchari/iliassbouchari.github.io) | One-page online CV, print ready, French and English<br><em>HTML · CSS · JS</em> | [open](https://iliassbouchari.github.io/) |
+| # | Repository | What it is | Stack | Live |
+|:--:|---|---|---|---|
+| **01** | [iliassbouchari](https://github.com/iliassbouchari/iliassbouchari) | This profile: the entry point and the index of everything below | SVG · Markdown | you are here |
+| **02** | [cmc-infrastructure-toolkit](https://github.com/iliassbouchari/cmc-infrastructure-toolkit) | 8 PowerShell scripts, 5 docs and the full internship report from the 850+ PC campus (AD DS, GPO, hardening) | PowerShell · Windows Server · GPO | [report](https://github.com/iliassbouchari/cmc-infrastructure-toolkit/blob/main/Rapport_Stage_CMC.pdf) |
+| **03** | [cscn](https://github.com/iliassbouchari/cscn) | CSCN S5 timetable: French and English, offline PWA, PNG and `.ics` export | HTML · CSS · JS | [open](https://iliassbouchari.github.io/cscn/) |
+| **04** | [cv-v2](https://github.com/iliassbouchari/cv-v2) | Portfolio: the three case studies, experience, write-ups as PDF | HTML · CSS · JS | [open](https://iliassbouchari.github.io/cv-v2/) |
+| **05** | [iliassbouchari.github.io](https://github.com/iliassbouchari/iliassbouchari.github.io) | One-page online CV, print ready, French and English | HTML · CSS · JS | [open](https://iliassbouchari.github.io/) |
+
+## Featured case studies
+
+1. **[Domain join automation](https://github.com/iliassbouchari/cmc-infrastructure-toolkit/blob/main/scripts/Join-Domain.ps1)** — a USB-run PowerShell script that sets DNS to the domain controller, asks for the naming fields, renames the PC and joins it in the right OU. **About 20 minutes down to under 3 minutes per PC** across 850+ workstations. Built with Mohamed Zegui.
+2. **[Campus Active Directory and GPO deployment](https://github.com/iliassbouchari/cmc-infrastructure-toolkit/blob/main/docs/ad-architecture.md)** — one domain, a 3-level OU tree by administration / pole / room, a naming convention per workstation, and silent software installs by GPO.
+3. **[CSCN S5 timetable](https://iliassbouchari.github.io/cscn/)** — the faculty published the timetable as a picture in a post; I turned it into a bilingual page with a today highlight, PNG and `.ics` export, that also works offline as a PWA.
 
 ## About me
+
+<div align="center">
+<img src="wabi-idcard.svg" width="100%" alt="Identity card: Iliass Bouchari (WABI), Systems and Networks Technician, Cybersecurity, aspiring SOC analyst. Licence student in Cyber Security and Digital Trust (L-CSCN, S5), 850+ PCs managed at CMC, CCNA x3, goal SOC analyst with Wazuh, English B2 and French A2, El Jadida, Casablanca-Settat, Morocco, open to internships.">
+</div>
+
+<details>
+<summary>Plain-text version</summary>
 
 Student in Licence Cyber Security and Digital Trust (L-CSCN, S5), Sep 2026 – Jun 2027, at the Faculté Polydisciplinaire de Sidi Bennour (FPSB), Université Chouaib Doukkali. I build on the OFPPT Technicien Spécialisé Infrastructure Digitale (Systèmes et Réseaux, 2024 – 2026) and Cisco CCNA 1-3. I like building and securing real infrastructure: Active Directory, Cisco networks, Fortinet firewalls and automation that saves time on the ground. Living in El Jadida for my studies; internship in Casablanca-Settat, Morocco.
 
@@ -53,16 +64,39 @@ Student in Licence Cyber Security and Digital Trust (L-CSCN, S5), Sep 2026 – J
 - English – B2 · French – A2
 - Reach me: [Bouchariliass@gmail.com](mailto:Bouchariliass@gmail.com)
 
-<details>
-<summary>View the original WABI identity card</summary>
+</details>
+
+## Tech stack
 
 <div align="center">
-<img src="wabi-idcard.svg" width="100%" alt="Identity card: Iliass Bouchari (WABI), Systems and Networks Technician, Cybersecurity, aspiring SOC analyst. Licence student in Cyber Security and Digital Trust (L-CSCN, S5), 850+ PCs managed at CMC, CCNA x3, goal SOC analyst with Wazuh, English B2 and French A2, El Jadida, Casablanca-Settat, Morocco, open to internships.">
+<img src="wabi-stack.svg" width="100%" alt="Tech stack: Cisco, Fortinet, Windows Server, Active Directory, PowerShell, Docker, Proxmox, Ubuntu, Red Hat, Zabbix, Wazuh, VMware ESXi">
 </div>
+
+<details>
+<summary>What is hands-on and what is lab</summary>
+
+Hands-on at CMC (Jan–Jun 2026): Windows Server, Active Directory, DNS, GPO, PowerShell, HP BIOS and workstation hardening, FortiGate (introduction: FortiOS, logs, policies), Cisco switching and routing.
+
+Lab and personal work: Proxmox, Wazuh, Zabbix, Docker, Linux servers. These are not production work from the internship.
 
 </details>
 
+## Infrastructure and lab topology
+
+*General diagram. At CMC I worked on Active Directory, GPO deployment and an introduction to FortiGate. Wazuh, Proxmox and Zabbix on it are lab items.*
+
+<div align="center">
+<img src="wabi-network.svg" width="100%" alt="Animated network topology: Internet, FortiGate, Cisco core, server and campus switches, AD, Wazuh, Proxmox, Zabbix and PC sectors">
+</div>
+
 ## Experience, projects and labs
+
+<div align="center">
+<img src="wabi-terminal.svg" width="100%" alt="PowerShell terminal listing experience at CMC (Jan to Jun 2026), CMC administration internship (Jul to Oct 2025) and KAEFER (Jul to Aug 2024), and five projects">
+</div>
+
+<details>
+<summary>Plain-text version</summary>
 
 **Experience**
 
@@ -82,49 +116,9 @@ Student in Licence Cyber Security and Digital Trust (L-CSCN, S5), Sep 2026 – J
 
 The scripts and the architecture docs are public in the [CMC Infrastructure Toolkit](https://github.com/iliassbouchari/cmc-infrastructure-toolkit); the write-ups are on the [portfolio](https://iliassbouchari.github.io/cv-v2/).
 
-<details>
-<summary>View the original WABI terminal illustration</summary>
-
-<div align="center">
-<img src="wabi-terminal.svg" width="100%" alt="PowerShell terminal listing experience at CMC (Jan to Jun 2026), CMC administration internship (Jul to Oct 2025) and KAEFER (Jul to Aug 2024), and five projects">
-</div>
-
-</details>
-
-## Tech stack
-
-Hands-on at CMC (Jan–Jun 2026): Windows Server, Active Directory, DNS, GPO, PowerShell, HP BIOS and workstation hardening, FortiGate (introduction: FortiOS, logs, policies), Cisco switching and routing.
-
-Lab and personal work: Proxmox, Wazuh, Zabbix, Docker, Linux servers. These are not production work from the internship.
-
-<details>
-<summary>View the original technology stack illustration</summary>
-
-<div align="center">
-<img src="wabi-stack.svg" width="100%" alt="Tech stack: Cisco, Fortinet, Windows Server, Active Directory, PowerShell, Docker, Proxmox, Ubuntu, Red Hat, Zabbix, Wazuh, VMware ESXi">
-</div>
-
-</details>
-
-## Infrastructure and lab topology
-
-*General diagram. At CMC I worked on Active Directory, GPO deployment and an introduction to FortiGate. Wazuh, Proxmox and Zabbix on it are lab items.*
-
-<details>
-<summary>View the original illustration</summary>
-
-<div align="center">
-<img src="wabi-network.svg" width="100%" alt="Animated network topology: Internet, FortiGate, Cisco core, server and campus switches, AD, Wazuh, Proxmox, Zabbix and PC sectors">
-</div>
-
 </details>
 
 ## GitHub activity
-
-[View contribution activity on GitHub](https://github.com/iliassbouchari?tab=overview)
-
-<details>
-<summary>Show the original stats and streak cards</summary>
 
 <div align="center">
 
@@ -133,8 +127,12 @@ Lab and personal work: Proxmox, Wazuh, Zabbix, Docker, Linux servers. These are 
 
 </div>
 
-</details>
+---
 
-## Contact
+<div align="center">
 
-[Email me](mailto:Bouchariliass@gmail.com) · [LinkedIn](https://www.linkedin.com/in/iliassbouchari/)
+<a href="mailto:Bouchariliass@gmail.com"><img src="https://img.shields.io/badge/LET'S%20TALK-BOUCHARILIASS%40GMAIL.COM-fbefd5?style=for-the-badge&labelColor=7d0000" alt="Email me"></a>
+
+**Repositories:** [CMC Infrastructure Toolkit](https://github.com/iliassbouchari/cmc-infrastructure-toolkit) · [CSCN S5 timetable](https://github.com/iliassbouchari/cscn) · [cv-v2 portfolio](https://github.com/iliassbouchari/cv-v2) · [Online CV](https://github.com/iliassbouchari/iliassbouchari.github.io)
+
+</div>
