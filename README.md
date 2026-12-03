@@ -46,6 +46,34 @@ Five repositories, one design: same banner family, same badge colours (`#7d0000`
 2. **[Campus Active Directory and GPO deployment](https://github.com/iliassbouchari/cmc-infrastructure-toolkit/blob/main/docs/ad-architecture.md)** — one domain, a 3-level OU tree by administration / pole / room, a naming convention per workstation, and silent software installs by GPO.
 3. **[CSCN S5 timetable](https://iliassbouchari.github.io/cscn/)** — the faculty published the timetable as a picture in a post; I turned it into a bilingual page with a today highlight, PNG and `.ics` export, that also works offline as a PWA.
 
+### Visual walkthrough
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/wabi-motion/project-signals-static-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/wabi-motion/project-signals-static.svg">
+  <source media="(max-width: 640px)" srcset="assets/wabi-motion/project-signals-mobile.svg">
+  <img src="assets/wabi-motion/project-signals.svg" width="100%" alt="A signal branches from WABI to the online CV, case studies and the student timetable. The original WABI character waves you in.">
+</picture>
+
+<details>
+<summary>Two more visual guides</summary>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/wabi-motion/field-vs-lab-static-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/wabi-motion/field-vs-lab-static.svg">
+  <source media="(max-width: 640px)" srcset="assets/wabi-motion/field-vs-lab-mobile.svg">
+  <img src="assets/wabi-motion/field-vs-lab.svg" width="100%" alt="Side-by-side cards distinguish CMC internship technology from home lab tools. The original WABI character inspects both tracks.">
+</picture>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/wabi-motion/impact-trace-static-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/wabi-motion/impact-trace-static.svg">
+  <source media="(max-width: 640px)" srcset="assets/wabi-motion/impact-trace-mobile.svg">
+  <img src="assets/wabi-motion/impact-trace.svg" width="100%" alt="A comparison trail shows CMC domain join going from about 20 minutes to under three minutes per workstation. The original WABI character sprints through the time saved.">
+</picture>
+
+</details>
+
 ## About me
 
 <div align="center">
