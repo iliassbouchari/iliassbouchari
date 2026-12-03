@@ -19,60 +19,47 @@ Student in Licence Cyber Security and Digital Trust (L-CSCN, S5) · 850+ PCs man
 
 ---
 
-## Right now
-
-| Focus | Detail |
-|---|---|
-| **Studying** | Licence Cyber Security and Digital Trust (L-CSCN), semester 5, FPSB — Université Chouaib Doukkali, Sep 2026 – Jun 2027 |
-| **Building on** | OFPPT Technicien Spécialisé Infrastructure Digitale (Systèmes et Réseaux, class IDOSR201, 2024 – 2026) and Cisco CCNA 1-3 |
-| **Working towards** | SOC analyst, with Wazuh (SIEM) as the track I am building on |
-| **Available for** | A systems, networks or cybersecurity internship in Casablanca-Settat |
-
 ## My repositories
 
-Five repositories, one design: same banner family, same badge colours (`#7d0000` / `#fbefd5` / `#ffd98a`), same monospace type. Start with the toolkit if you want the technical depth; start with the online CV if you have two minutes.
+<div align="center" class="projects">
 
-| # | Repository | What it is | Stack | Live |
-|:--:|---|---|---|---|
-| **01** | [iliassbouchari](https://github.com/iliassbouchari/iliassbouchari) | This profile: the entry point and the index of everything below | SVG · Markdown | you are here |
-| **02** | [cmc-infrastructure-toolkit](https://github.com/iliassbouchari/cmc-infrastructure-toolkit) | 8 PowerShell scripts, 5 docs and the full internship report from the 850+ PC campus (AD DS, GPO, hardening) | PowerShell · Windows Server · GPO | [report](https://github.com/iliassbouchari/cmc-infrastructure-toolkit/blob/main/Rapport_Stage_CMC.pdf) |
-| **03** | [cscn](https://github.com/iliassbouchari/cscn) | CSCN S5 timetable: French and English, offline PWA, PNG and `.ics` export | HTML · CSS · JS | [open](https://iliassbouchari.github.io/cscn/) |
-| **04** | [cv-v2](https://github.com/iliassbouchari/cv-v2) | Portfolio: the three case studies, experience, write-ups as PDF | HTML · CSS · JS | [open](https://iliassbouchari.github.io/cv-v2/) |
-| **05** | [iliassbouchari.github.io](https://github.com/iliassbouchari/iliassbouchari.github.io) | One-page online CV, print ready, French and English | HTML · CSS · JS | [open](https://iliassbouchari.github.io/) |
+<a href="https://github.com/iliassbouchari/cmc-infrastructure-toolkit"><img width="348" src="assets/wabi-profile-visual/toolkit.svg" alt="CMC Infrastructure Toolkit · PowerShell · AD · GPO"></a>
+<a href="https://github.com/iliassbouchari/cscn"><img width="348" src="assets/wabi-profile-visual/timetable.svg" alt="CSCN S5 timetable · PWA · FR / EN · PNG / ICS"></a>
+<a href="https://github.com/iliassbouchari/cv-v2"><img width="348" src="assets/wabi-profile-visual/casebook.svg" alt="Portfolio · cv-v2 · Case studies · PDF write-ups"></a>
+<a href="https://github.com/iliassbouchari/iliassbouchari.github.io"><img width="348" src="assets/wabi-profile-visual/resume.svg" alt="Online CV · Bilingual · One-page PDF"></a>
+
+</div>
 
 ## Featured case studies
-
-1. **[Domain join automation](https://github.com/iliassbouchari/cmc-infrastructure-toolkit/blob/main/scripts/Join-Domain.ps1)** — a USB-run PowerShell script that sets DNS to the domain controller, asks for the naming fields, renames the PC and joins it in the right OU. **About 20 minutes down to under 3 minutes per PC** across 850+ workstations. Built with Mohamed Zegui.
-2. **[Campus Active Directory and GPO deployment](https://github.com/iliassbouchari/cmc-infrastructure-toolkit/blob/main/docs/ad-architecture.md)** — one domain, a 3-level OU tree by administration / pole / room, a naming convention per workstation, and silent software installs by GPO.
-3. **[CSCN S5 timetable](https://iliassbouchari.github.io/cscn/)** — the faculty published the timetable as a picture in a post; I turned it into a bilingual page with a today highlight, PNG and `.ics` export, that also works offline as a PWA.
 
 ### Visual walkthrough
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/wabi-motion/project-signals-static-mobile.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/wabi-motion/project-signals-static.svg">
-  <source media="(max-width: 640px)" srcset="assets/wabi-motion/project-signals-mobile.svg">
-  <img src="assets/wabi-motion/project-signals.svg" width="100%" alt="A signal branches from WABI to the online CV, case studies and the student timetable. The original WABI character waves you in.">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/wabi-profile-visual/impact-static-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/wabi-profile-visual/impact-static.svg">
+  <source media="(max-width: 640px)" srcset="assets/wabi-profile-visual/impact-mobile.svg">
+  <img src="assets/wabi-profile-visual/impact.svg" width="100%" alt="WABI inserts a USB drive and launches the PowerShell domain-join workflow. Domain joining dropped from about 20 minutes to under three minutes per workstation. The CMC campus had 850+ workstations. Co-built with Mohamed Zegui.">
 </picture>
 
-<details>
-<summary>Two more visual guides</summary>
+[Read the domain-join case study](https://iliassbouchari.github.io/cv-v2/#case-domain-join) · [PowerShell script](https://github.com/iliassbouchari/cmc-infrastructure-toolkit/blob/main/scripts/Join-Domain.ps1)
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/wabi-motion/field-vs-lab-static-mobile.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/wabi-motion/field-vs-lab-static.svg">
-  <source media="(max-width: 640px)" srcset="assets/wabi-motion/field-vs-lab-mobile.svg">
-  <img src="assets/wabi-motion/field-vs-lab.svg" width="100%" alt="Side-by-side cards distinguish CMC internship technology from home lab tools. The original WABI character inspects both tracks.">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/wabi-profile-visual/campus-static-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/wabi-profile-visual/campus-static.svg">
+  <source media="(max-width: 640px)" srcset="assets/wabi-profile-visual/campus-mobile.svg">
+  <img src="assets/wabi-profile-visual/campus.svg" width="100%" alt="WABI plugs in a network cable and traces the campus directory: Active Directory organizes administration, training poles and rooms, and Group Policy helps deploy software.">
 </picture>
+
+[Read the AD/GPO case study](https://iliassbouchari.github.io/cv-v2/#case-ad-gpo) · [Architecture](https://github.com/iliassbouchari/cmc-infrastructure-toolkit/blob/main/docs/ad-architecture.md)
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/wabi-motion/impact-trace-static-mobile.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/wabi-motion/impact-trace-static.svg">
-  <source media="(max-width: 640px)" srcset="assets/wabi-motion/impact-trace-mobile.svg">
-  <img src="assets/wabi-motion/impact-trace.svg" width="100%" alt="A comparison trail shows CMC domain join going from about 20 minutes to under three minutes per workstation. The original WABI character sprints through the time saved.">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="assets/wabi-profile-visual/cs-static-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/wabi-profile-visual/cs-static.svg">
+  <source media="(max-width: 640px)" srcset="assets/wabi-profile-visual/cs-mobile.svg">
+  <img src="assets/wabi-profile-visual/cs.svg" width="100%" alt="WABI pins a date card onto the CSCN timetable. The bilingual PWA highlights today and supports PNG and ICS exports.">
 </picture>
 
-</details>
+[Open the live timetable](https://iliassbouchari.github.io/cscn/)
 
 ## About me
 
@@ -145,6 +132,18 @@ Lab and personal work: Proxmox, Wazuh, Zabbix, Docker, Linux servers. These are 
 The scripts and the architecture docs are public in the [CMC Infrastructure Toolkit](https://github.com/iliassbouchari/cmc-infrastructure-toolkit); the write-ups are on the [portfolio](https://iliassbouchari.github.io/cv-v2/).
 
 </details>
+
+## Cisco course badges
+
+Three course badges. Each card opens the credential on Credly.
+
+<div align="center" class="badges">
+
+<a href="https://www.credly.com/badges/4e587400-68ad-4b11-a059-6a8212e51422/public_url"><img width="348" src="assets/wabi-profile-visual/itn.svg" alt="Introduction to Networks · Cisco CCNA course badge 01"></a>
+<a href="https://www.credly.com/badges/726f8ac8-f2c6-4a55-8b76-9e81c3143165/public_url"><img width="348" src="assets/wabi-profile-visual/srwe.svg" alt="Switching, Routing, and Wireless Essentials · Cisco CCNA course badge 02"></a>
+<a href="https://www.credly.com/badges/1f35f72e-a121-410f-9262-389c03c4da4b/public_url"><img width="348" src="assets/wabi-profile-visual/ensa.svg" alt="Enterprise Networking, Security, and Automation · Cisco CCNA course badge 03"></a>
+
+</div>
 
 ## GitHub activity
 
